@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paycheck Planner — Weekly Household Budget</title>
+<meta name="description" content="Paycheck Planner stretches one household paycheck to the next: paydays, bills due before payday, weekly spending envelopes, a will-we-make-it forecast and savings goals.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">$</span>
+      <span class="brand-name">Paycheck Planner</span>
+      <span class="brand-tag">weekly household budget</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#/" data-nav="dashboard">Dashboard</a>
+      <a href="#/paydays" data-nav="paydays">Paydays</a>
+      <a href="#/bills" data-nav="bills">Bills</a>
+      <a href="#/envelopes" data-nav="envelopes">Envelopes</a>
+      <a href="#/goals" data-nav="goals">Goals</a>
+      <a href="#/forecast" data-nav="forecast">Forecast</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="view" aria-live="polite"></main>
+<footer class="wrap foot">
+  <p>Paycheck Planner is a planning tool for one household. Figures are the Rivera household&rsquo;s own
+  example week, 28 November &ndash; 4 December 2026. Nothing here leaves your browser: your ticks and
+  notes are saved only on this device.</p>
+  <p><a href="#/">Dashboard</a> &middot; <a href="#/forecast">Will we make it?</a> &middot;
+  <a href="#/paydays">Payday calendar</a></p>
+</footer>
+<script src="data.js"></script>
+<script src="paydays.js"></script>
+<script src="forecast.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
